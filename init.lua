@@ -26,6 +26,10 @@ end
 require "lazy_setup"
 require "polish"
 
--- my stuff
+-- my stuff --
+
 require "lsp"
 require "node_version"
+
+-- Delete full word with Ctrl + Backspace in Insert Mode
+vim.keymap.set("i", "<C-H>", "<C-W>", { noremap = true })
